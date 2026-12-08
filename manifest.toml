@@ -5,7 +5,7 @@ name = "OpenCloud"
 description.en = "Online storage, file sharing platform"
 description.fr = "Stockage en ligne, plateforme de partage de fichiers"
 
-version = "9.2.0~ynh2"
+version = "9.3.0~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -50,14 +50,14 @@ ram.runtime = "50M"
     [resources.sources.main]
     extract = false
     rename = "opencloud"
-    amd64.url = "https://github.com/opencloud-eu/opencloud/releases/download/v9.2.0/opencloud-9.2.0-linux-amd64"
-    amd64.sha256 = "6dd961024170b77838b9c61f0b03767fe9bf27d4ba8265d6537cb2e6a228b9be"
-    arm64.url = "https://github.com/opencloud-eu/opencloud/releases/download/v9.2.0/opencloud-9.2.0-linux-arm64"
-    arm64.sha256 = "f0778e22f05dae50bfdb6ec50ce6561676387a0947b0cb5a6eb21d8926e98db8"
-    armhf.url = "https://github.com/opencloud-eu/opencloud/releases/download/v9.2.0/opencloud-9.2.0-linux-arm"
-    armhf.sha256 = "92f7abc80ffcbf16b17fd8cd0fdd0fbcf0564fb7e81af8f37a9178df4b8fa61e"
-    i386.url = "https://github.com/opencloud-eu/opencloud/releases/download/v9.2.0/opencloud-9.2.0-linux-386"
-    i386.sha256 = "6f1a0fd2f7c46bc692d7a6cbe61ab0abbe993ccf33e669a69be3d64b597e1890"
+    amd64.url = "https://github.com/opencloud-eu/opencloud/releases/download/v9.3.0/opencloud-9.3.0-linux-amd64"
+    amd64.sha256 = "b481d520b383e8fe2c1cac2cd0e2b08c65a1dddd1be857f89d33b75c70c7897c"
+    arm64.url = "https://github.com/opencloud-eu/opencloud/releases/download/v9.3.0/opencloud-9.3.0-linux-arm64"
+    arm64.sha256 = "6583452e32e0e223ebb2595bb60da5e0f01edcc09f042bddcc40cbd77cfbd377"
+    armhf.url = "https://github.com/opencloud-eu/opencloud/releases/download/v9.3.0/opencloud-9.3.0-linux-arm"
+    armhf.sha256 = "95b2e81a7c615dcbad0e3ba6ce42085ca9ca193565ec3b3eaca4469b575f683c"
+    i386.url = "https://github.com/opencloud-eu/opencloud/releases/download/v9.3.0/opencloud-9.3.0-linux-386"
+    i386.sha256 = "4ae9fece70b0f5b3e4423ccd15dd669a114abe3459e09c27851fb5ad8df908ec"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset.amd64 = "^opencloud-.*-linux-amd64$"
